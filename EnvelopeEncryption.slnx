@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EnvelopeEncryption/EnvelopeEncryption.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EnvelopeEncryption.Tests/EnvelopeEncryption.Tests.csproj" />
+  </Folder>
+</Solution>
